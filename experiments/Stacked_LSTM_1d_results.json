@@ -1,0 +1,17 @@
+{
+    "parameters": {
+        "autoencoder": "Stacked Autoencoder (SAE)",
+        "forecaster": "LSTM",
+        "latent_dim": 16,
+        "window_size": 20,
+        "forecast_horizon": 1,
+        "epochs": 150,
+        "lr": 0.001
+    },
+    "metrics": {
+        "RMSE": 17.49754590989691,
+        "MAE": 13.974935799837112,
+        "MAPE": 135.07881279276518,
+        "R2": -0.0024882987031364934
+    }
+}

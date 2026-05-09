@@ -1,0 +1,17 @@
+{
+    "parameters": {
+        "autoencoder": "Variational Autoencoder (VAE)",
+        "forecaster": "Transformer",
+        "latent_dim": 16,
+        "window_size": 50,
+        "forecast_horizon": 1,
+        "epochs": 30,
+        "lr": 0.001
+    },
+    "metrics": {
+        "RMSE": 17.6647930274984,
+        "MAE": 14.3789187864117,
+        "MAPE": 113.26837837185903,
+        "R2": -0.021744092488913846
+    }
+}

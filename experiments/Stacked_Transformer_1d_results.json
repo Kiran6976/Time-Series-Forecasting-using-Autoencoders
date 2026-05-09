@@ -1,0 +1,17 @@
+{
+    "parameters": {
+        "autoencoder": "Stacked Autoencoder (SAE)",
+        "forecaster": "Transformer",
+        "latent_dim": 16,
+        "window_size": 50,
+        "forecast_horizon": 1,
+        "epochs": 30,
+        "lr": 0.001
+    },
+    "metrics": {
+        "RMSE": 17.47841323363941,
+        "MAE": 13.945603587705156,
+        "MAPE": 134.31301664682428,
+        "R2": -0.0002971574039714042
+    }
+}

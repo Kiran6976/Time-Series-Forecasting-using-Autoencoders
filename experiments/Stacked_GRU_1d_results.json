@@ -1,0 +1,17 @@
+{
+    "parameters": {
+        "autoencoder": "Stacked Autoencoder (SAE)",
+        "forecaster": "GRU",
+        "latent_dim": 16,
+        "window_size": 50,
+        "forecast_horizon": 1,
+        "epochs": 30,
+        "lr": 0.001
+    },
+    "metrics": {
+        "RMSE": 17.47686873379011,
+        "MAE": 13.964477254644684,
+        "MAPE": 126.52025701375216,
+        "R2": -0.00012038042459749931
+    }
+}

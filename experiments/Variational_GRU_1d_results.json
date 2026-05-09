@@ -1,0 +1,17 @@
+{
+    "parameters": {
+        "autoencoder": "Variational Autoencoder (VAE)",
+        "forecaster": "GRU",
+        "latent_dim": 16,
+        "window_size": 20,
+        "forecast_horizon": 1,
+        "epochs": 50,
+        "lr": 0.001
+    },
+    "metrics": {
+        "RMSE": 17.71669092690542,
+        "MAE": 14.206555933084177,
+        "MAPE": 101.32414742167153,
+        "R2": -0.02775653383422627
+    }
+}

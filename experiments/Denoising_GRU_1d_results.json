@@ -1,0 +1,17 @@
+{
+    "parameters": {
+        "autoencoder": "Denoising Autoencoder (DAE)",
+        "forecaster": "GRU",
+        "latent_dim": 16,
+        "window_size": 50,
+        "forecast_horizon": 1,
+        "epochs": 30,
+        "lr": 0.001
+    },
+    "metrics": {
+        "RMSE": 17.481898054703176,
+        "MAE": 13.977095508705014,
+        "MAPE": 122.40616119455096,
+        "R2": -0.0006960728043687858
+    }
+}

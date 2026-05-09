@@ -1,0 +1,17 @@
+{
+    "parameters": {
+        "autoencoder": "Denoising Autoencoder (DAE)",
+        "forecaster": "Transformer",
+        "latent_dim": 16,
+        "window_size": 50,
+        "forecast_horizon": 1,
+        "epochs": 30,
+        "lr": 0.001
+    },
+    "metrics": {
+        "RMSE": 17.478264507053098,
+        "MAE": 13.971531808376312,
+        "MAPE": 123.62139488688446,
+        "R2": -0.00028013410253402427
+    }
+}

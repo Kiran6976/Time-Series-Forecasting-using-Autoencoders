@@ -1,0 +1,17 @@
+{
+    "parameters": {
+        "autoencoder": "Base Autoencoder (AE)",
+        "forecaster": "Transformer",
+        "latent_dim": 16,
+        "window_size": 50,
+        "forecast_horizon": 1,
+        "epochs": 30,
+        "lr": 0.001
+    },
+    "metrics": {
+        "RMSE": 17.47707328196585,
+        "MAE": 13.949411006725352,
+        "MAPE": 132.7270914175708,
+        "R2": -0.00014379125403252146
+    }
+}

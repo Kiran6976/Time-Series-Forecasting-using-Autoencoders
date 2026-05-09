@@ -1,0 +1,17 @@
+{
+    "parameters": {
+        "autoencoder": "Base Autoencoder (AE)",
+        "forecaster": "GRU",
+        "latent_dim": 16,
+        "window_size": 50,
+        "forecast_horizon": 1,
+        "epochs": 30,
+        "lr": 0.001
+    },
+    "metrics": {
+        "RMSE": 17.55113614205969,
+        "MAE": 13.904134263163028,
+        "MAPE": 149.66583303445512,
+        "R2": -0.008638401273552088
+    }
+}
